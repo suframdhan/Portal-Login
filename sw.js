@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aksara-pwa-v3.5';
+const CACHE_NAME = 'aksara-pwa-v4.0';
 const urlsToCache = [
   './',
   './index.html',
